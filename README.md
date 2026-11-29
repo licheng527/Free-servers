@@ -5,7 +5,7 @@
 
 <h2>免费节点：</h2>
 <blockquote>
-<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-11-29 03:16:04 (北京时间)</p>
+<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-11-29 09:44:36 (北京时间)</p>
 </blockquote>
 <h4>本页面由某人实时手动挨个节点测速，但不同地区运营商网络仍有差异，可能会有超时节点。</h4>
 <blockquote>
@@ -15,8 +15,10 @@
 <h4>节点列表：(这里仅展示部分节点)</h4>
 
 ```
-vless://1c0250ec-2dbc-40be-bd18-90b5e812ceaa@213.176.92.37:443?type=ws&sni=pg.fm6dw.dpdns.org&security=tls#%F0%9F%87%AB%F0%9F%87%AE%E8%8A%AC%E5%85%B0FI010%201.18MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
-vless://17c068a5-97cb-40a2-bf60-215b749c0508@honeycombnode.website:443?type=tcp&sni=honeycombnode.website&security=tls&flow=xtls-rprx-vision&security=reality&pbk=7EY13JUT6TfZc9Jnk-SiZL3foUw6PA56byhCQi1szxs&sid=be5f517e33cb153f#%F0%9F%87%B5%F0%9F%87%B1%E6%B3%A2%E5%85%B0PL006%201.69MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://b69cf773-da16-486e-afce-a45b94f998b3@158.220.88.180:8443?type=ws&sni=senflarelink-node-m3bfbn.pages.dev&security=tls#%F0%9F%87%AC%F0%9F%87%A7%E8%8B%B1%E5%9B%BDGB001%201.84MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://b69cf773-da16-486e-afce-a45b94f998b3@77.238.227.222:8443?type=ws&sni=senflarelink-node-m3bfbn.pages.dev&security=tls#%F0%9F%87%B3%F0%9F%87%B1%E8%8D%B7%E5%85%B0NL095%201.48MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://7b102311-43fd-4e8f-877e-8090623c101d@161.118.220.38:443?type=ws&sni=vp58.cc.cd&security=tls#%F0%9F%87%B8%F0%9F%87%AC%E6%96%B0%E5%8A%A0%E5%9D%A1SG059%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://b69cf773-da16-486e-afce-a45b94f998b3@31.57.62.173:8443?type=ws&sni=senflarelink-node-wj1gsa.pages.dev&security=tls#%F0%9F%87%B8%F0%9F%87%AA%E7%91%9E%E5%85%B8SE013%201.02MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
 ```
 
 ---
