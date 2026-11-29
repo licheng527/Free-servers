@@ -5,7 +5,7 @@
 
 <h2>免费节点：</h2>
 <blockquote>
-<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-11-29 09:44:36 (北京时间)</p>
+<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-11-29 19:12:15 (北京时间)</p>
 </blockquote>
 <h4>本页面由某人实时手动挨个节点测速，但不同地区运营商网络仍有差异，可能会有超时节点。</h4>
 <blockquote>
@@ -15,10 +15,7 @@
 <h4>节点列表：(这里仅展示部分节点)</h4>
 
 ```
-vless://b69cf773-da16-486e-afce-a45b94f998b3@158.220.88.180:8443?type=ws&sni=senflarelink-node-m3bfbn.pages.dev&security=tls#%F0%9F%87%AC%F0%9F%87%A7%E8%8B%B1%E5%9B%BDGB001%201.84MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
-vless://b69cf773-da16-486e-afce-a45b94f998b3@77.238.227.222:8443?type=ws&sni=senflarelink-node-m3bfbn.pages.dev&security=tls#%F0%9F%87%B3%F0%9F%87%B1%E8%8D%B7%E5%85%B0NL095%201.48MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
-vless://7b102311-43fd-4e8f-877e-8090623c101d@161.118.220.38:443?type=ws&sni=vp58.cc.cd&security=tls#%F0%9F%87%B8%F0%9F%87%AC%E6%96%B0%E5%8A%A0%E5%9D%A1SG059%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
-vless://b69cf773-da16-486e-afce-a45b94f998b3@31.57.62.173:8443?type=ws&sni=senflarelink-node-wj1gsa.pages.dev&security=tls#%F0%9F%87%B8%F0%9F%87%AA%E7%91%9E%E5%85%B8SE013%201.02MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.166:8443?type=tcp&sni=usr-6b09ce88-api-v3.alcors.net&security=tls&flow=xtls-rprx-vision#%F0%9F%87%AB%F0%9F%87%AE%E8%8A%AC%E5%85%B0FI047%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
 ```
 
 ---
