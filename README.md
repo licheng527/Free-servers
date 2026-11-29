@@ -5,7 +5,7 @@
 
 <h2>免费节点：</h2>
 <blockquote>
-<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-11-29 19:12:15 (北京时间)</p>
+<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-11-30 03:40:28 (北京时间)</p>
 </blockquote>
 <h4>本页面由某人实时手动挨个节点测速，但不同地区运营商网络仍有差异，可能会有超时节点。</h4>
 <blockquote>
@@ -15,7 +15,7 @@
 <h4>节点列表：(这里仅展示部分节点)</h4>
 
 ```
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.166:8443?type=tcp&sni=usr-6b09ce88-api-v3.alcors.net&security=tls&flow=xtls-rprx-vision#%F0%9F%87%AB%F0%9F%87%AE%E8%8A%AC%E5%85%B0FI047%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#%F0%9F%87%AE%F0%9F%87%B9%E6%84%8F%E5%A4%A7%E5%88%A9IT003%201.05MB/s%E7%BA%AF%E5%87%80%20TG%40jcnode
 ```
 
 ---
