@@ -5,7 +5,7 @@
 
 <h2>免费节点：</h2>
 <blockquote>
-<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-01 13:17:18 (北京时间)</p>
+<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-02 08:39:59 (北京时间)</p>
 </blockquote>
 <h4>本页面由某人实时手动挨个节点测速，但不同地区运营商网络仍有差异，可能会有超时节点。</h4>
 <blockquote>
@@ -15,7 +15,8 @@
 <h4>节点列表：(这里仅展示部分节点)</h4>
 
 ```
-vless://1c0250ec-2dbc-40be-bd18-90b5e812ceaa@159.255.32.80:443?type=ws&sni=pg.fm6dw.dpdns.org&security=tls#%F0%9F%87%AB%F0%9F%87%AE%E8%8A%AC%E5%85%B0FI007%201.51MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://b69cf773-da16-486e-afce-a45b94f998b3@129.158.198.241:8443?type=ws&sni=senflarelink-node-2ott2x.pages.dev&security=tls#%F0%9F%87%BA%F0%9F%87%B8%E7%BE%8E%E5%9B%BDUS126%200.82MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.240.125.254:8443?type=tcp&sni=api-v1-6b09ce88.vmagnum.win&security=tls&flow=xtls-rprx-vision#%F0%9F%87%B3%F0%9F%87%B1%E8%8D%B7%E5%85%B0NL512%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
 ```
 
 ---
