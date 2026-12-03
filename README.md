@@ -5,7 +5,7 @@
 
 <h2>免费节点：</h2>
 <blockquote>
-<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-02 08:39:59 (北京时间)</p>
+<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-03 09:15:22 (北京时间)</p>
 </blockquote>
 <h4>本页面由某人实时手动挨个节点测速，但不同地区运营商网络仍有差异，可能会有超时节点。</h4>
 <blockquote>
@@ -15,8 +15,8 @@
 <h4>节点列表：(这里仅展示部分节点)</h4>
 
 ```
-vless://b69cf773-da16-486e-afce-a45b94f998b3@129.158.198.241:8443?type=ws&sni=senflarelink-node-2ott2x.pages.dev&security=tls#%F0%9F%87%BA%F0%9F%87%B8%E7%BE%8E%E5%9B%BDUS126%200.82MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.240.125.254:8443?type=tcp&sni=api-v1-6b09ce88.vmagnum.win&security=tls&flow=xtls-rprx-vision#%F0%9F%87%B3%F0%9F%87%B1%E8%8D%B7%E5%85%B0NL512%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://92e8d9dc-8e3b-4f81-a278-d18c6bf1b962@147.90.14.132:443?type=ws&sni=app-base-njw3ky.pages.dev&security=tls#%F0%9F%87%A7%F0%9F%87%AA%E6%AF%94%E5%88%A9%E6%97%B6BE006%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://7c99688e-18c6-41a8-94bd-8ecdb22ceb4d@146.75.117.242:443?type=ws&sni=barbered-mattocks.video-streams.org&security=tls#%F0%9F%87%BA%F0%9F%87%B8%E7%BE%8E%E5%9B%BDUS0092%201.17MB/s%E7%BA%AF%E5%87%80%20TG%40jcnode
 ```
 
 ---
