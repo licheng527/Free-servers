@@ -5,7 +5,7 @@
 
 <h2>免费节点：</h2>
 <blockquote>
-<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-08 13:52:56 (北京时间)</p>
+<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-09 01:24:22 (北京时间)</p>
 </blockquote>
 <h4>本页面由某人实时手动挨个节点测速，但不同地区运营商网络仍有差异，可能会有超时节点。</h4>
 <blockquote>
@@ -15,7 +15,7 @@
 <h4>节点列表：(这里仅展示部分节点)</h4>
 
 ```
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@188.93.211.164:8443?type=ws&sni=senflarelink-node-4ov84o.pages.dev&security=tls#%F0%9F%87%AB%F0%9F%87%AE%E8%8A%AC%E5%85%B0FI021%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://1f6c7131-2910-4e5e-9703-e489c4da0031@51.68.34.78:20275?type=ws#%F0%9F%87%AB%F0%9F%87%B7%E6%B3%95%E5%9B%BDFR003%201.79MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
 ```
 
 ---
