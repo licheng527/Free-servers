@@ -5,7 +5,7 @@
 
 <h2>免费节点：</h2>
 <blockquote>
-<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-09 01:24:22 (北京时间)</p>
+<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-09 11:00:05 (北京时间)</p>
 </blockquote>
 <h4>本页面由某人实时手动挨个节点测速，但不同地区运营商网络仍有差异，可能会有超时节点。</h4>
 <blockquote>
@@ -15,7 +15,7 @@
 <h4>节点列表：(这里仅展示部分节点)</h4>
 
 ```
-vless://1f6c7131-2910-4e5e-9703-e489c4da0031@51.68.34.78:20275?type=ws#%F0%9F%87%AB%F0%9F%87%B7%E6%B3%95%E5%9B%BDFR003%201.79MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?sni=bdc5a0t.lt4.h1clayd.click&security=tls&security=reality&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3#%F0%9F%87%B1%F0%9F%87%B9LT002%200.79MB/s%E5%8D%B1%E9%99%A9%20TG%40jcnode
 ```
 
 ---
