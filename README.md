@@ -5,7 +5,7 @@
 
 <h2>免费节点：</h2>
 <blockquote>
-<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-12 18:49:53 (北京时间)</p>
+<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-13 11:29:14 (北京时间)</p>
 </blockquote>
 <h4>本页面由某人实时手动挨个节点测速，但不同地区运营商网络仍有差异，可能会有超时节点。</h4>
 <blockquote>
@@ -15,10 +15,7 @@
 <h4>节点列表：(这里仅展示部分节点)</h4>
 
 ```
-vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@82.115.5.140:8443?type=ws&sni=mohammad38526.pages.dev&security=tls#%F0%9F%87%B3%F0%9F%87%B1%E8%8D%B7%E5%85%B0NL112%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
-vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@217.60.2.212:443?type=ws&sni=cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev&security=tls#%F0%9F%87%B8%F0%9F%87%AA%E7%91%9E%E5%85%B8SE021%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
-vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@195.135.253.236:2053?type=ws&sni=mohammad38526.pages.dev&security=tls#%F0%9F%87%B1%F0%9F%87%B9LT006%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#%F0%9F%87%AE%F0%9F%87%B9%E6%84%8F%E5%A4%A7%E5%88%A9IT007%200.88MB/s%E7%BA%AF%E5%87%80%20TG%40jcnode
+vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@2.59.163.231:443?type=ws&sni=byyzz.pages.dev&security=tls#%F0%9F%87%B5%F0%9F%87%B1%E6%B3%A2%E5%85%B0PL006%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
 ```
 
 ---
