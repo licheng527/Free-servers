@@ -5,7 +5,7 @@
 
 <h2>免费节点：</h2>
 <blockquote>
-<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-14 17:14:16 (北京时间)</p>
+<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-15 17:05:22 (北京时间)</p>
 </blockquote>
 <h4>本页面由某人实时手动挨个节点测速，但不同地区运营商网络仍有差异，可能会有超时节点。</h4>
 <blockquote>
@@ -15,9 +15,9 @@
 <h4>节点列表：(这里仅展示部分节点)</h4>
 
 ```
-vless://70dbe40d-1974-49ab-a293-cf6063298321@80.66.79.158:443?type=tcp&sni=90ac46t.msk1.safetunn.shop&security=tls&security=reality&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63#%F0%9F%87%B7%F0%9F%87%BA%E4%BF%84%E7%BD%97%E6%96%AFRU002%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
-vless://eababe24-e616-4d04-a1f7-64d737181bf4@144.31.3.127:443?type=xhttp&sni=wispwardengame.net&security=tls&security=reality&pbk=b32p0P-hFC6YgIhS4wCzl87WyyeJQuupOlTvRKQzwQI&sid=a1b2c3d4e5f6a7b8#%F0%9F%87%B5%F0%9F%87%B1%E6%B3%A2%E5%85%B0PL001%203.44MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
-vless://55bd4521-3f45-4749-9855-6f37d0140984@da1c91t.es2.hopnode.icu:443?type=raw&sni=da1c91t.es2.hopnode.icu&security=tls&flow=xtls-rprx-vision&security=reality&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3#%F0%9F%87%AA%F0%9F%87%AAEE001%200.94MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#%F0%9F%87%AE%F0%9F%87%B9%E6%84%8F%E5%A4%A7%E5%88%A9IT023%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E7%BA%AF%E5%87%80%20TG%40jcnode
+vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@195.123.210.147:443?type=ws&sni=byyzz.pages.dev&security=tls#%F0%9F%87%A6%F0%9F%87%B9%E5%A5%A5%E5%9C%B0%E5%88%A9AT015%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@5.35.46.168:443?type=ws&sni=byyzz.pages.dev&security=tls#%F0%9F%87%A9%F0%9F%87%AA%E5%BE%B7%E5%9B%BDDE078%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
 ```
 
 ---
