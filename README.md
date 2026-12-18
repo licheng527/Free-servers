@@ -5,7 +5,7 @@
 
 <h2>免费节点：</h2>
 <blockquote>
-<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-19 01:03:01 (北京时间)</p>
+<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-19 05:24:38 (北京时间)</p>
 </blockquote>
 <h4>本页面由某人实时手动挨个节点测速，但不同地区运营商网络仍有差异，可能会有超时节点。</h4>
 <blockquote>
@@ -15,9 +15,10 @@
 <h4>节点列表：(这里仅展示部分节点)</h4>
 
 ```
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.191.111.39:19999#%F0%9F%87%A7%F0%9F%87%AA%E6%AF%94%E5%88%A9%E6%97%B6BE008%201.14MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.171:19999#%F0%9F%87%A8%F0%9F%87%A6%E5%8A%A0%E6%8B%BF%E5%A4%A7CA012%201.68MB/s%E7%BA%AF%E5%87%80%20TG%40jcnode
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.175.145.150:19999#%F0%9F%87%BA%F0%9F%87%B8%E7%BE%8E%E5%9B%BDUS226%201.45MB/s%E7%BA%AF%E5%87%80%20TG%40jcnode
+vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@64.176.53.200:443?type=ws&sni=cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev&security=tls#%F0%9F%87%AF%F0%9F%87%B5%E6%97%A5%E6%9C%ACJP046%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@5.188.190.84:443?type=ws&sni=cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev&security=tls#%F0%9F%87%B9%F0%9F%87%B7%E5%9C%9F%E8%80%B3%E5%85%B6TR007%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://4d945644-69ab-47e0-98b3-d43a6313135d@91.199.147.41:443?type=ws&sni=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV&security=tls#%F0%9F%87%A6%F0%9F%87%B9%E5%A5%A5%E5%9C%B0%E5%88%A9AT016%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://24916ad0-847d-4522-9e17-f4347dee57fd@172.67.67.89:443?type=ws&sni=kv.074167.xyz&security=tls#%F0%9F%87%B8%F0%9F%87%AC%E6%96%B0%E5%8A%A0%E5%9D%A1SG080%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
 ```
 
 ---
