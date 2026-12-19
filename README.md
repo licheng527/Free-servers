@@ -5,7 +5,7 @@
 
 <h2>免费节点：</h2>
 <blockquote>
-<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-19 16:57:13 (北京时间)</p>
+<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-19 22:50:53 (北京时间)</p>
 </blockquote>
 <h4>本页面由某人实时手动挨个节点测速，但不同地区运营商网络仍有差异，可能会有超时节点。</h4>
 <blockquote>
@@ -15,9 +15,7 @@
 <h4>节点列表：(这里仅展示部分节点)</h4>
 
 ```
-vmess://eyJ2IjogIjIiLCAicHMiOiAiXHVkODNjXHVkZGU4XHVkODNjXHVkZGU2XHU1MmEwXHU2MmZmXHU1OTI3Q0EyMzAgMS4yNU1CL3NcdTdlYWZcdTUxYzAgVEdAamNub2RlIiwgImFkZCI6ICIxNzguOTMuMjEyLjIyMiIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9
-vmess://eyJ2IjogIjIiLCAicHMiOiAiXHVkODNjXHVkZGU4XHVkODNjXHVkZGU2XHU1MmEwXHU2MmZmXHU1OTI3Q0EwMTUgMS43Nk1CL3NcdTdlYWZcdTUxYzAgVEdAamNub2RlIiwgImFkZCI6ICIxNzguOTMuMjEyLjIzMyIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIn0=
-vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@i24kipwye.szf-1ebtukit4v5o-node.552213.xyz:21105?type=tcp&sni=makona.is&security=tls&flow=xtls-rprx-vision&security=reality&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&sid=c6c33208#%F0%9F%87%B7%F0%9F%87%B4%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9ARO160%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E5%8D%B1%E9%99%A9%20TG%40jcnode
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#%F0%9F%87%AE%F0%9F%87%B9%E6%84%8F%E5%A4%A7%E5%88%A9IT013%200.82MB/s%E7%BA%AF%E5%87%80%20TG%40jcnode
 ```
 
 ---
