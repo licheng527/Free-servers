@@ -5,7 +5,7 @@
 
 <h2>免费节点：</h2>
 <blockquote>
-<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-23 02:28:12 (北京时间)</p>
+<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-23 08:51:54 (北京时间)</p>
 </blockquote>
 <h4>本页面由某人实时手动挨个节点测速，但不同地区运营商网络仍有差异，可能会有超时节点。</h4>
 <blockquote>
@@ -15,7 +15,7 @@
 <h4>节点列表：(这里仅展示部分节点)</h4>
 
 ```
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.204.147.142:52014?type=tcp&sni=cloudflare.com&security=tls&flow=xtls-rprx-vision&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A9%F0%9F%87%AA%E5%BE%B7%E5%9B%BDDE078%201.13MB/s%E7%BA%AF%E5%87%80%20TG%40jcnode
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.122.130.7:52014?type=tcp&sni=cloudflare.com&security=tls&flow=xtls-rprx-vision&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%BA%F0%9F%87%B8%E7%BE%8E%E5%9B%BDUS224%201.39MB/s%E7%BA%AF%E5%87%80%20TG%40jcnode
 ```
 
 ---
