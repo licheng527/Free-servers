@@ -5,7 +5,7 @@
 
 <h2>免费节点：</h2>
 <blockquote>
-<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-25 17:40:09 (北京时间)</p>
+<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-26 02:02:20 (北京时间)</p>
 </blockquote>
 <h4>本页面由某人实时手动挨个节点测速，但不同地区运营商网络仍有差异，可能会有超时节点。</h4>
 <blockquote>
@@ -15,9 +15,9 @@
 <h4>节点列表：(这里仅展示部分节点)</h4>
 
 ```
-vless://0bb8b560-b056-4245-8b9d-231a0a78c54b@51.38.50.15:443?type=ws&sni=vip.freevpn.cloudns.biz&security=tls#%F0%9F%87%A9%F0%9F%87%AA%E5%BE%B7%E5%9B%BDDE005%201.63MB/s%E7%BA%AF%E5%87%80%20TG%40jcnode
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@c2a3fcg.de27.hopnode.icu:443?type=grpc&sni=c2a3fcg.de27.hopnode.icu&security=tls&security=reality&pbk=l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s&sid=54a479e84023e8c0#%F0%9F%87%A9%F0%9F%87%AA%E5%BE%B7%E5%9B%BDDE060%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E7%BA%AF%E5%87%80%20TG%40jcnode
-vless://0bb8b560-b056-4245-8b9d-231a0a78c54b@40.233.116.225:443?type=ws&sni=vip.freevpn.cloudns.biz&security=tls#%F0%9F%87%BA%F0%9F%87%B8%E7%BE%8E%E5%9B%BDUS077%201.06MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://0bb8b560-b056-4245-8b9d-231a0a78c54b@193.42.62.63:443?type=ws&sni=vip.freevpn.cloudns.biz&security=tls#%F0%9F%87%A9%F0%9F%87%AA%E5%BE%B7%E5%9B%BDDE007%201.57MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://0bb8b560-b056-4245-8b9d-231a0a78c54b@65.21.109.73:443?type=ws&sni=vip.freevpn.cloudns.biz&security=tls#%F0%9F%87%AB%F0%9F%87%AE%E8%8A%AC%E5%85%B0FI008%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://62b94836-6a13-433f-958c-f40362e9c272@66.151.43.131:443?type=ws&sni=xinlove.pages.dev&security=tls#%F0%9F%87%B3%F0%9F%87%B1%E8%8D%B7%E5%85%B0NL046%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E7%BA%AF%E5%87%80%20TG%40jcnode
 ```
 
 ---
