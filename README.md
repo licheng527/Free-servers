@@ -5,7 +5,7 @@
 
 <h2>免费节点：</h2>
 <blockquote>
-<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-26 02:02:20 (北京时间)</p>
+<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-26 08:43:50 (北京时间)</p>
 </blockquote>
 <h4>本页面由某人实时手动挨个节点测速，但不同地区运营商网络仍有差异，可能会有超时节点。</h4>
 <blockquote>
@@ -15,9 +15,9 @@
 <h4>节点列表：(这里仅展示部分节点)</h4>
 
 ```
-vless://0bb8b560-b056-4245-8b9d-231a0a78c54b@193.42.62.63:443?type=ws&sni=vip.freevpn.cloudns.biz&security=tls#%F0%9F%87%A9%F0%9F%87%AA%E5%BE%B7%E5%9B%BDDE007%201.57MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
-vless://0bb8b560-b056-4245-8b9d-231a0a78c54b@65.21.109.73:443?type=ws&sni=vip.freevpn.cloudns.biz&security=tls#%F0%9F%87%AB%F0%9F%87%AE%E8%8A%AC%E5%85%B0FI008%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
-vless://62b94836-6a13-433f-958c-f40362e9c272@66.151.43.131:443?type=ws&sni=xinlove.pages.dev&security=tls#%F0%9F%87%B3%F0%9F%87%B1%E8%8D%B7%E5%85%B0NL046%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E7%BA%AF%E5%87%80%20TG%40jcnode
+vless://42026ed0-7d74-4585-8e46-0fe6aa4d665a@104.18.155.229:443?type=ws&sni=www.genflix.co.id.r3xxe.eu.cc&security=tls#%F0%9F%87%BA%F0%9F%87%B8%E7%BE%8E%E5%9B%BDUS095%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://0bb8b560-b056-4245-8b9d-231a0a78c54b@38.175.200.121:443?type=ws&sni=vip.freevpn.cloudns.biz&security=tls#%F0%9F%87%BA%F0%9F%87%B8%E7%BE%8E%E5%9B%BDUS091%200.46MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@152.53.111.168:443?type=ws&sni=cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev&security=tls#%F0%9F%87%A6%F0%9F%87%B9%E5%A5%A5%E5%9C%B0%E5%88%A9AT001%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
 ```
 
 ---
