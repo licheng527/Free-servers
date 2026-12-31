@@ -5,7 +5,7 @@
 
 <h2>免费节点：</h2>
 <blockquote>
-<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-31 09:29:26 (北京时间)</p>
+<p style="text-align: center;">节点每3小时自动更新，更新时间：2026-12-31 17:57:03 (北京时间)</p>
 </blockquote>
 <h4>本页面由某人实时手动挨个节点测速，但不同地区运营商网络仍有差异，可能会有超时节点。</h4>
 <blockquote>
@@ -15,8 +15,8 @@
 <h4>节点列表：(这里仅展示部分节点)</h4>
 
 ```
-vless://b538377e-c372-414d-bd02-becfed21852f@31.57.29.13:443?type=ws&sni=shazam.wbciran.com&security=tls#%F0%9F%87%BA%F0%9F%87%B8%E7%BE%8E%E5%9B%BDUS271%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
-vless://b538377e-c372-414d-bd02-becfed21852f@5.39.249.167:443?type=ws&sni=shazam.wbciran.com&security=tls#%F0%9F%87%BA%F0%9F%87%B8%E7%BE%8E%E5%9B%BDUS228%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@84.21.189.167:8443?type=xhttp&sni=de3.relaysurf.icu&security=tls#%F0%9F%87%A9%F0%9F%87%AA%E5%BE%B7%E5%9B%BDDE003%202.12MB/s%E7%BA%AF%E5%87%80%20TG%40jcnode
+vless://3021ba56-3ed4-40b4-93a1-d5f4cee3d119@18.239.83.215:443?type=xhttp&sni=uk.marzex-special.sbs&security=tls#%F0%9F%87%AC%F0%9F%87%A7%E8%8B%B1%E5%9B%BDGB016%201.87MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
 ```
 
 ---
