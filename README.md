@@ -5,7 +5,7 @@
 
 <h2>免费节点：</h2>
 <blockquote>
-<p style="text-align: center;">节点每3小时自动更新，更新时间：2027-01-01 03:13:09 (北京时间)</p>
+<p style="text-align: center;">节点每3小时自动更新，更新时间：2027-01-01 09:44:05 (北京时间)</p>
 </blockquote>
 <h4>本页面由某人实时手动挨个节点测速，但不同地区运营商网络仍有差异，可能会有超时节点。</h4>
 <blockquote>
@@ -15,7 +15,8 @@
 <h4>节点列表：(这里仅展示部分节点)</h4>
 
 ```
-vless://06285b43-b428-4512-9e49-715154406d4a@177.202.71.170:443?type=tcp&sni=plcdn-a1.msemse.ru&security=tls&flow=xtls-rprx-vision&security=reality&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&sid=58b281371fb21d07#%F0%9F%87%B5%F0%9F%87%B1%E6%B3%A2%E5%85%B0PL001%201.84MB/s%E7%BA%AF%E5%87%80%20TG%40jcnode
+vless://3021ba56-3ed4-40b4-93a1-d5f4cee3d119@18.239.83.85:443?type=xhttp&sni=uk.marzex-special.sbs&security=tls#%F0%9F%87%AC%F0%9F%87%A7%E8%8B%B1%E5%9B%BDGB006%201.98MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://3021ba56-3ed4-40b4-93a1-d5f4cee3d119@18.239.83.64:443?type=xhttp&sni=uk.marzex-special.sbs&security=tls#%F0%9F%87%AC%F0%9F%87%A7%E8%8B%B1%E5%9B%BDGB025%201.64MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
 ```
 
 ---
