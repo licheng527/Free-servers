@@ -5,7 +5,7 @@
 
 <h2>免费节点：</h2>
 <blockquote>
-<p style="text-align: center;">节点每3小时自动更新，更新时间：2027-01-01 09:44:05 (北京时间)</p>
+<p style="text-align: center;">节点每3小时自动更新，更新时间：2027-01-01 18:27:08 (北京时间)</p>
 </blockquote>
 <h4>本页面由某人实时手动挨个节点测速，但不同地区运营商网络仍有差异，可能会有超时节点。</h4>
 <blockquote>
@@ -15,8 +15,10 @@
 <h4>节点列表：(这里仅展示部分节点)</h4>
 
 ```
-vless://3021ba56-3ed4-40b4-93a1-d5f4cee3d119@18.239.83.85:443?type=xhttp&sni=uk.marzex-special.sbs&security=tls#%F0%9F%87%AC%F0%9F%87%A7%E8%8B%B1%E5%9B%BDGB006%201.98MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
-vless://3021ba56-3ed4-40b4-93a1-d5f4cee3d119@18.239.83.64:443?type=xhttp&sni=uk.marzex-special.sbs&security=tls#%F0%9F%87%AC%F0%9F%87%A7%E8%8B%B1%E5%9B%BDGB025%201.64MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb@193.181.210.52:8443?type=ws&sni=7ab5k7jgo1.ts.edui.bbroot.com&security=tls#%F0%9F%87%A9%F0%9F%87%B0DK002%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://3021ba56-3ed4-40b4-93a1-d5f4cee3d119@18.239.83.232:443?type=xhttp&sni=uk.marzex-special.sbs&security=tls#%F0%9F%87%AC%F0%9F%87%A7%E8%8B%B1%E5%9B%BDGB050%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://3021ba56-3ed4-40b4-93a1-d5f4cee3d119@18.239.83.86:443?type=xhttp&sni=uk.marzex-special.sbs&security=tls#%F0%9F%87%AC%F0%9F%87%A7%E8%8B%B1%E5%9B%BDGB019%200.86MB/s%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb@57.128.179.189:443?type=ws&sni=k0bqq.vgqb.an1.a6.edui.bbroot.com&security=tls#%F0%9F%87%BA%F0%9F%87%B8%E7%BE%8E%E5%9B%BDUS263%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
 ```
 
 ---
