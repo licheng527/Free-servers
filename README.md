@@ -5,7 +5,7 @@
 
 <h2>免费节点：</h2>
 <blockquote>
-<p style="text-align: center;">节点每3小时自动更新，更新时间：2027-01-02 09:45:10 (北京时间)</p>
+<p style="text-align: center;">节点每3小时自动更新，更新时间：2027-01-02 17:44:04 (北京时间)</p>
 </blockquote>
 <h4>本页面由某人实时手动挨个节点测速，但不同地区运营商网络仍有差异，可能会有超时节点。</h4>
 <blockquote>
@@ -15,8 +15,8 @@
 <h4>节点列表：(这里仅展示部分节点)</h4>
 
 ```
-vless://f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb@146.235.199.164:443?type=ws&sni=k0bqq.vgqb.an1.a6.edui.bbroot.com&security=tls#%F0%9F%87%BA%F0%9F%87%B8%E7%BE%8E%E5%9B%BDUS280%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
-vless://f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb@87.251.87.111:443?type=ws&sni=k0bqq.vgqb.an1.a6.edui.bbroot.com&security=tls#%F0%9F%87%BA%F0%9F%87%B8%E7%BE%8E%E5%9B%BDUS521%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb@94.177.8.237:443?type=ws&sni=48na9.nsgf.3b8.bc.edui.bbroot.com&security=tls#%F0%9F%87%A6%F0%9F%87%B9%E5%A5%A5%E5%9C%B0%E5%88%A9AT007%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
+vless://f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb@104.26.14.111:8443?type=ws&sni=7ab5k7jgo1.ts.edui.bbroot.com&security=tls#%F0%9F%87%BA%F0%9F%87%B8%E7%BE%8E%E5%9B%BDUS207%20%E6%B5%8B%E9%80%9F%E6%9C%AA%E7%9F%A5%E4%B8%AD%E6%80%A7%20TG%40jcnode
 ```
 
 ---
